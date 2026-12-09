@@ -42,7 +42,8 @@ export default async function BoardData({ compact = false, fallback = false }: {
             <rect x="2.5" y="11.5" width="6" height="6" rx="1" stroke="currentColor" strokeWidth="1.5" />
             <rect x="11.5" y="11.5" width="6" height="6" rx="1" stroke="currentColor" strokeWidth="1.5" />
           </svg>
-          <span>{fallback ? "Past 12 months fallback" : "Past 12 months"}</span>
+          {/* fallback leaderboard message should be simple and same for all cases */}
+          <span>{fallback ? "Past 12 months" : "Past 12 months"}</span>
         </span>
       }
       showHeading={fallback || !compact}
